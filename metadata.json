@@ -1,0 +1,6 @@
+{
+  "name": "CleanBreath",
+  "description": "GenAI-powered family air-quality assistant turning live smog data into simple daily actions and measurable health, emissions, and cost impact.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
